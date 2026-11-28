@@ -64,7 +64,7 @@ export default function AboutPage() {
       {/* STATS BAR */}
       <div className="pg-stats-bar">
         <div className="pg-stats-inner">
-          {[{ n: '11+', l: 'Services' },{ n: '7', l: 'Emirates' },{ n: 'Free', l: 'WhatsApp Quote' },{ n: 'Same Day', l: 'Availability' },{ n: '100%', l: 'Satisfaction' }].map((s, i) => (
+          {[{ n: '11+', l: 'Services' },{ n: '7', l: 'Emirates' },{ n: 'Free', l: 'WhatsApp Quote' },{ n: 'Same Day', l: 'Availability' },{ n: 'Trained', l: 'Checked Team' }].map((s, i) => (
             <div key={s.l} className={`pg-stat${i > 0 ? ' pg-stat-bordered' : ''}`}>
               <div className="pg-stat-num">{s.n}</div>
               <div className="pg-stat-label">{s.l}</div>
@@ -168,7 +168,7 @@ export default function AboutPage() {
             {[
               { n: '01', title: 'Experienced & Background-Checked Professionals', desc: 'Every Madinat Alhaya technician passes rigorous background verification and comprehensive training before servicing any property. We don\'t learn on your home — our staff arrives fully prepared.' },
               { n: '02', title: 'Equipment Brought to Your Home', desc: 'We bring extraction machines for carpets and upholstery, steam cleaners and marble polishing machines to your home, so the deep work is done on site.' },
-              { n: '03', title: '100% Eco-Friendly & Non-Toxic Solutions', desc: 'Our biodegradable, non-toxic cleaning products are powerful on stains but completely safe for children, pets, and allergy sufferers. Zero harsh chemicals — zero compromise on results.' },
+              { n: '03', title: 'Eco-Friendly Products, Safe for Kids & Pets', desc: 'We use eco-friendly cleaning products that work on stains and are safe for children and pets in your home.' },
               { n: '04', title: 'Transparent Pricing with No Hidden Fees', desc: 'Every quote is detailed and final. No surprise charges after the job. No add-on fees you weren\'t told about. Just honest, upfront pricing with professional results.' },
               { n: '05', title: 'Evening Bookings, Monday to Saturday', desc: 'We work Monday to Saturday from 9 AM to 10 PM, so a deep clean or sofa wash can be booked around your day — including evenings after work.' },
               { n: '06', title: 'International-Standard Cleaning Techniques', desc: 'We follow globally recognized professional standards for carpet cleaning, sofa cleaning, upholstery care, and water damage restoration — delivering results that meet the highest industry benchmarks in Dubai and UAE.' },
