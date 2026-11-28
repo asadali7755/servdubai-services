@@ -29,6 +29,17 @@ carpet 24 Nov, mattress 28 Nov, recliner 1 Dec, all 11:00). Old "AED 399"
 villa post deleted. Other old posts with unconfirmed claims (24/7, 99.9%,
 "only / first company", "tested in UK and USA") still up, waiting on the owner.
 
+Status (28 Nov 2026): posts 5-8 scheduled (5, 8, 12, 15 Dec, all 11:00,
+"Learn more" buttons with UTM links). Posts 9-12 wait for new job photos.
+
+marblepro.ae's profile (same Google account): **Marble polishing and
+crystallization services**, business id 1094955966002180052, cid
+9770771076887647238 (the map embed and footer links on marblepro.ae use it).
+Muwaileh Commercial, Sharjah, +971 54 556 7799, 3.9 stars (11 reviews).
+Its last three posts (Oct/Nov 2026) promise a "1-month written guarantee"
+and a "fixed-price quote", which are not confirmed claims; they wait on the
+owner's guarantee decision.
+
 ### 2. Who and when
 
 - Ask **every** customer, the same day, after the job is done. Google does
@@ -178,19 +189,74 @@ Photo: `08-recliner-sofa.jpg`
 Button: Learn more ->
 `https://servedubai.ae/services/upholstery-cleaning?utm_source=google&utm_medium=gbp&utm_campaign=post-upholstery`
 
-### Weeks 3-4: posts 5-8 (need new real photos first)
+### December, posts 5-8 (scheduled 11:00, Tue and Sat)
+
+Photos: the team's own before/after images from
+`media-library\images\...for GBP`, saved as JPG in `gbp-ready`. Not used:
+"White & brown L shape sofa" (a child's face is in the shot) and "Eco
+Freindly Shampoo wash" (wall radiator, probably not our job).
+
+**Post 5, Sat 5 Dec: beige L-shape sofa.** Photo `10-sofa-beige-l-shape.jpg`
+
+> Before and after: a beige L-shape sofa we cleaned at the customer's home
+> in Dubai. Light fabric shows every mark, and dust and daily use slowly
+> turn it grey. We vacuum, treat the stains, then shampoo and extract the
+> dirt from the fabric.
+> Trained, background-checked cleaners and eco-friendly products that are
+> safe for kids and pets. Send a photo of your sofa on WhatsApp for a free
+> quote.
+
+Button: Learn more ->
+`https://servedubai.ae/services/sofa-cleaning?utm_source=google&utm_medium=gbp&utm_campaign=post-sofa-beige`
+
+**Post 6, Tue 8 Dec: fitted carpet.** Photo `11-carpet-fitted.jpg`
+
+> Before and after: a fitted carpet cleaned at the customer's place. Spills
+> and foot traffic leave dark patches that a vacuum cannot lift. We
+> shampoo the carpet and extract the dirty water, so the dirt comes out of
+> the fibres instead of spreading.
+> Same-day slots are available. Get a free quote on WhatsApp.
+
+Button: Learn more ->
+`https://servedubai.ae/services/carpet-cleaning?utm_source=google&utm_medium=gbp&utm_campaign=post-carpet-fitted`
+
+**Post 7, Sat 12 Dec: sofa bed before the holidays.** Photo `12-sofa-bed-grey.jpg`
+
+> Guests coming for the holidays? This grey sofa bed had stains across the
+> seat. We cleaned it at the customer's home with stain treatment, shampoo
+> and extraction. We also clean fabric and leather sofas, recliners and
+> armchairs.
+> Eco-friendly products that are safe for kids and pets. Free quote on
+> WhatsApp.
+
+Button: Learn more ->
+`https://servedubai.ae/services/sofa-cleaning?utm_source=google&utm_medium=gbp&utm_campaign=post-sofa-bed`
+
+**Post 8, Tue 15 Dec: living room rug.** Photo `13-rug-living-room.jpg`
+
+> Before and after: a living room rug cleaned in the customer's home. Sand
+> and dust settle deep in rug fibres and make light rugs look grey. We
+> shampoo and rinse-extract the rug on site, so you do not have to roll it
+> up or send it away.
+> Trained, background-checked team. Same-day slots and a free quote on
+> WhatsApp.
+
+Button: Learn more ->
+`https://servedubai.ae/services/carpet-cleaning?utm_source=google&utm_medium=gbp&utm_campaign=post-rug`
+
+### Late December: posts 9-12 (need new real photos first)
 
 The media library has no real job photos for these. Ask the team to take
 before/after photos on the next jobs (checklist below), then post:
 
 | Post | Service | Link (button: Learn more) |
 |---|---|---|
-| 5 | Marble polishing | `https://servedubai.ae/services/marble-polishing?utm_source=google&utm_medium=gbp&utm_campaign=post-marble` |
-| 6 | Curtain cleaning (at home, no removal) | `https://servedubai.ae/services/curtain-cleaning?utm_source=google&utm_medium=gbp&utm_campaign=post-curtain` |
-| 7 | Dining chair cleaning | `https://servedubai.ae/services/dining-chair-cleaning?utm_source=google&utm_medium=gbp&utm_campaign=post-dining-chairs` |
-| 8 | Move-out deep cleaning for apartments | `https://servedubai.ae/services/apartment-cleaning?utm_source=google&utm_medium=gbp&utm_campaign=post-move-out` |
+| 9 | Marble polishing | `https://servedubai.ae/services/marble-polishing?utm_source=google&utm_medium=gbp&utm_campaign=post-marble` |
+| 10 | Curtain cleaning (at home, no removal) | `https://servedubai.ae/services/curtain-cleaning?utm_source=google&utm_medium=gbp&utm_campaign=post-curtain` |
+| 11 | Dining chair cleaning | `https://servedubai.ae/services/dining-chair-cleaning?utm_source=google&utm_medium=gbp&utm_campaign=post-dining-chairs` |
+| 12 | Move-out deep cleaning for apartments | `https://servedubai.ae/services/apartment-cleaning?utm_source=google&utm_medium=gbp&utm_campaign=post-move-out` |
 
-Texts for 5-8 follow the same pattern: what we clean, that it is done at
+Texts for 9-12 follow the same pattern: what we clean, that it is done at
 the customer's place, one or two confirmed facts, free WhatsApp quote.
 
 **Photo checklist for the team**
