@@ -1111,7 +1111,7 @@ const cityLocalContent: Record<string, CityLocalContent> = {
       },
       {
         question: 'Is same-day service available in Al Dhait?',
-        answer: "Usually yes, since Al Dhait sits close to our RAK route. Message early in the day for the best chance of a same-day slot; next-day is otherwise guaranteed.",
+        answer: "Usually yes, since Al Dhait sits close to our RAK route. Message early in the day for the best chance of a same-day slot; otherwise we book the next free slot.",
       },
     ],
   },
@@ -1166,7 +1166,7 @@ const cityLocalContent: Record<string, CityLocalContent> = {
       },
       {
         question: 'Is Digdaga covered for same-day booking?',
-        answer: "Next-day service is the safer guarantee for Digdaga since it sits slightly off our main RAK City route, but same-day is often possible if you message early.",
+        answer: "Digdaga sits slightly off our main RAK City route, so a next-day slot is more likely, but same-day is often possible if you message early.",
       },
     ],
   },

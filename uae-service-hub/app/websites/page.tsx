@@ -33,7 +33,7 @@ const sites = [
       'Bathroom deep scrubbing & sanitization',
       'Balcony & outdoor area cleaning',
     ],
-    stats: [{ n: 'All 7', l: 'Emirates' }, { n: 'Same Day', l: 'Service' }, { n: '100%', l: 'Guaranteed' }],
+    stats: [{ n: 'All 7', l: 'Emirates' }, { n: 'Same Day', l: 'Service' }, { n: 'Free', l: 'Quote' }],
   },
   {
     id: 'sofa',

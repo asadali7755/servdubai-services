@@ -420,15 +420,15 @@ A mattress is one of the most biologically active items in a home. Every night, 
 
 Why Professional Mattress Cleaning is Essential in the UAE
 
-While DIY methods like baking soda or home vacuuming can manage surface odors, they rarely reach the core of the problem. Our professional mattress cleaning Ras Al Khaimah and mattress cleaning Fujairah services use industrial-grade mattress deep cleaning machines designed to sanitize deep within the fabric layers, using HEPA filtration for complete allergen removal — a true deep clean from surface to core.
+While DIY methods like baking soda or home vacuuming can manage surface odors, they rarely reach the core of the problem. Our professional mattress cleaning Ras Al Khaimah and mattress cleaning Fujairah services use industrial-grade mattress deep cleaning machines designed to work deep within the fabric layers and lift dust and allergens — a true deep clean from surface to core.
 
 Advanced Steam Sanitization
 
 High-temperature steam cleaning is the gold standard for mattress hygiene. It effectively kills bacteria and dust mites without the need for harsh chemicals — making it completely safe for children and pets. Our mattress cleaning Umm Al Quwain and mattress cleaning Abu Dhabi teams use this method as standard.
 
-Specialized Stain Removal and HEPA Filtration
+Specialized Stain Removal and Dust Extraction
 
-Whether it is perspiration stains common in the UAE's warmer climate or accidental spills, our technicians use pH-balanced, eco-friendly cleaning agents that break down organic stains without damaging mattress fibers. Industrial vacuums with HEPA filters capture particles as small as 0.3 microns — ensuring dust and allergens are removed entirely, whether you live near Ajman's Corniche or RAK's Al Hamra Village.
+Whether it is perspiration stains common in the UAE's warmer climate or accidental spills, our technicians use pH-balanced, eco-friendly cleaning agents that break down organic stains without damaging mattress fibers. Strong vacuum extraction then lifts loose dust and allergens from the fabric, whether you live near Ajman's Corniche or RAK's Al Hamra Village.
 
 Our Mattress Deep Cleaning Process
 
@@ -442,10 +442,10 @@ Investing in mattress deep cleaning is an investment in your long-term respirato
     benefits: [
       'Mattress deep cleaning Dubai — transparent pricing',
       'Sofa and mattress deep cleaning package — save on combined booking',
-      'Industrial mattress deep cleaning machine with HEPA filtration',
+      'Mattress deep cleaning machine with strong vacuum extraction',
       'Deep cleaning mattress vacuum removes 0.3 micron particles',
       'Mattress deep cleaning services — all 7 UAE Emirates',
-      'Kills dust mites — deep cleaning of mattress guaranteed',
+      'Deep cleaning that targets dust mites and their debris',
       'pH-balanced eco-friendly products — safe for kids & pets',
       'Sofa carpet mattress deep cleaning in Dubai in one visit',
     ],
@@ -453,14 +453,14 @@ Investing in mattress deep cleaning is an investment in your long-term respirato
       'Industrial vacuum — removes surface dust, hair & loose debris',
       'Targeted spot treatment for stubborn & organic stains',
       'Deep steam sanitization — kills pathogens & allergens',
-      'HEPA extraction — removes particles as small as 0.3 microns',
+      'Vacuum extraction of fine desert dust and allergens',
       'Deodorizing & moisture-free drying to prevent mold',
       'Final inspection — mattress ready in 2–4 hours',
     ],
     faqs: [
       {
         question: 'Is it worth getting a mattress professionally cleaned?',
-        answer: 'Yes. Professional mattress deep cleaning uses industrial-strength steam and HEPA vacuums that penetrate deeper than household equipment, effectively removing millions of dust mites and deep-seated organic matter that cause allergies, asthma, and morning congestion.',
+        answer: 'Yes. Professional mattress deep cleaning uses steam and strong vacuum extraction that reach deeper than household equipment, effectively removing millions of dust mites and deep-seated organic matter that cause allergies, asthma, and morning congestion.',
       },
       {
         question: 'How much do mattress cleaning services Dubai cost?',
@@ -518,8 +518,8 @@ Investing in mattress deep cleaning is an investment in your long-term respirato
       },
       {
         headingLevel: 'h3',
-        heading: 'Step 1: Industrial-Strength HEPA Vacuuming',
-        text: 'Our mattress deep cleaning machine uses HEPA filtration capturing particles as small as 0.3 microns — removing surface debris, hair, fine desert dust, and loose allergens that standard household vacuums completely miss.',
+        heading: 'Step 1: Deep Vacuuming',
+        text: 'Our mattress deep cleaning machine removes surface debris, hair, fine desert dust, and loose allergens that standard household vacuums completely miss.',
       },
       {
         headingLevel: 'h3',
@@ -841,7 +841,7 @@ Madinat Alhaya provides car seats cleaning services across all 7 UAE Emirates �
       },
       {
         question: 'Can steam cleaning remove milk and coffee stains from car seats?',
-        answer: 'Yes. Professional high-temperature car seat steam cleaner is highly effective at breaking down organic stains like milk, coffee, and food spills — simultaneously neutralizing odors and killing bacteria. Car seats cleaning without leaving water stains guaranteed.',
+        answer: 'Yes. Professional high-temperature car seat steam cleaner is highly effective at breaking down organic stains like milk, coffee, and food spills — simultaneously neutralizing odors and killing bacteria.',
       },
       {
         question: 'Is it safe to professionally clean a baby car seat?',
@@ -946,7 +946,7 @@ Madinat Alhaya provides car seats cleaning services across all 7 UAE Emirates �
       {
         headingLevel: 'h3',
         heading: 'Advanced Steam Cleaning Technology',
-        text: 'Our professional car seat steam cleaner delivers faster drying times and superior disinfection compared to DIY methods. Industrial-grade car seats cleaning machine with HEPA filtration — far beyond what any home steam cleaner can achieve.',
+        text: 'Our professional car seat steam cleaner delivers faster drying times and superior disinfection compared to DIY methods.',
       },
       {
         headingLevel: 'h3',
@@ -1577,7 +1577,7 @@ Our cleaning teams undergo regular training in chemical handling, equipment oper
       {
         headingLevel: 'h2',
         heading: 'Why Choose Madinat Alhaya for Office Cleaning?',
-        text: 'Background-checked and uniformed staff, commercial-grade equipment, flexible scheduling, dedicated site supervisors for large clients, and competitive contract pricing. Our office cleaning company Dubai delivers consistent, inspectable results — visit after visit, guaranteed.',
+        text: 'Trained, background-checked staff, flexible scheduling around your working hours, and a free quote by phone or WhatsApp. The work is done at your office, on the days and times that suit your team.',
       },
     ],
     images: ['/images/services/office-cleaning.webp'],

@@ -40,6 +40,20 @@ Its last three posts (Oct/Nov 2026) promise a "1-month written guarantee"
 and a "fixed-price quote", which are not confirmed claims; they wait on the
 owner's guarantee decision.
 
+marblepro December posts (scheduled 28 Nov 2026, all 11:00, "Learn more"
+with UTM links; photos in `media-library\gbp-ready\mp-0*.jpg`, from the
+site's own project photos and video stills):
+
+| Date | Post | Link |
+|---|---|---|
+| Thu 3 Dec | Marble medallion at a villa entrance | `/services/marble-polishing-dubai` (post-medallion) |
+| Mon 7 Dec | Beige marble floor with inlay border | `/services/marble-floor-restoration` (post-beige-floor) |
+| Thu 10 Dec | White marble with grey veins; keep vinegar and lemon away | `/services/floor-polishing-dubai` (post-white-marble) |
+| Mon 14 Dec | Granite entrance stairs, before/after | `/services/marble-stairs-polishing-dubai` (post-granite-stairs) |
+
+Claims used: work at the customer's property, reply within 30 minutes, free
+site inspection and quote. No guarantee, prices, same-day or eco-friendly.
+
 ### 2. Who and when
 
 - Ask **every** customer, the same day, after the job is done. Google does

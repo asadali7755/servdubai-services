@@ -37,7 +37,7 @@ const faqSchema = {
     { '@type': 'Question', name: 'What areas in Dubai does Madinat Alhaya service?', acceptedAnswer: { '@type': 'Answer', text: 'We serve all major areas of Dubai including Dubai Marina, JBR, Downtown Dubai, Business Bay, Jumeirah, Arabian Ranches, Palm Jumeirah, JLT, JVC, Silicon Oasis, and Deira. We also extend services to Abu Dhabi, Sharjah, Ajman, RAK, Fujairah, and Umm Al Quwain.' } },
     { '@type': 'Question', name: 'Are Madinat Alhaya\'s cleaning products safe for children and pets?', acceptedAnswer: { '@type': 'Answer', text: 'Absolutely. We use only eco-friendly, non-toxic, and biodegradable cleaning solutions that are completely safe for children, pets, and family members with sensitivities. All products meet international safety standards.' } },
     { '@type': 'Question', name: 'Does Madinat Alhaya offer same-day cleaning services?', acceptedAnswer: { '@type': 'Answer', text: 'Yes, Madinat Alhaya offers same-day cleaning services based on availability. Contact us via WhatsApp or phone, describe your requirement, and we will deploy a team the same day whenever possible across Dubai and UAE.' } },
-    { '@type': 'Question', name: 'How does Madinat Alhaya handle Dubai\'s sand and dust problems?', acceptedAnswer: { '@type': 'Answer', text: 'We use HEPA-filtered vacuums that capture fine sand particles, industrial extraction for carpets and upholstery, and specialized AC vent cleaning. We recommend post-sandstorm deep cleans to remove the fine desert dust that settles on every surface.' } },
+    { '@type': 'Question', name: 'How does Madinat Alhaya handle Dubai\'s sand and dust problems?', acceptedAnswer: { '@type': 'Answer', text: 'We use strong vacuum extraction for fine sand, deep extraction for carpets and upholstery, and careful cleaning of AC vents. We recommend post-sandstorm deep cleans to remove the fine desert dust that settles on every surface.' } },
   ],
 }
 
@@ -167,7 +167,7 @@ export default function AboutPage() {
           <div className="pg-grid-3col">
             {[
               { n: '01', title: 'Experienced & Background-Checked Professionals', desc: 'Every Madinat Alhaya technician passes rigorous background verification and comprehensive training before servicing any property. We don\'t learn on your home — our staff arrives fully prepared.' },
-              { n: '02', title: 'Advanced Commercial-Grade Equipment', desc: 'We invest in truck-mounted carpet cleaners, HEPA vacuum systems, Italian diamond marble polishing machines, and industrial steam cleaners — not basic portable units.' },
+              { n: '02', title: 'Equipment Brought to Your Home', desc: 'We bring extraction machines for carpets and upholstery, steam cleaners and marble polishing machines to your home, so the deep work is done on site.' },
               { n: '03', title: '100% Eco-Friendly & Non-Toxic Solutions', desc: 'Our biodegradable, non-toxic cleaning products are powerful on stains but completely safe for children, pets, and allergy sufferers. Zero harsh chemicals — zero compromise on results.' },
               { n: '04', title: 'Transparent Pricing with No Hidden Fees', desc: 'Every quote is detailed and final. No surprise charges after the job. No add-on fees you weren\'t told about. Just honest, upfront pricing with professional results.' },
               { n: '05', title: 'Evening Bookings, Monday to Saturday', desc: 'We work Monday to Saturday from 9 AM to 10 PM, so a deep clean or sofa wash can be booked around your day — including evenings after work.' },
@@ -201,7 +201,7 @@ export default function AboutPage() {
           </div>
           <div className="pg-grid-4col">
             {[
-              { icon: '🏜️', h3: 'Sand & Dust Removal Expertise', desc: 'Dubai\'s desert environment deposits fine sand particles on every surface daily. We use HEPA-filtered vacuums, industrial extraction, and specialized AC vent cleaning to tackle sand buildup that regular vacuuming misses.' },
+              { icon: '🏜️', h3: 'Sand & Dust Removal Expertise', desc: 'Dubai\'s desert environment deposits fine sand particles on every surface daily. We use strong vacuum extraction, deep extraction for fabrics and careful AC vent cleaning to tackle sand buildup that regular vacuuming misses.' },
               { icon: '💧', h3: 'Hard Water Stain Treatment', desc: 'Dubai\'s hard water causes mineral deposits on glass, marble, and fixtures. Our pH-neutral stone-safe cleaners and acid-based glass treatments dissolve scale buildup without damaging surfaces.' },
               { icon: '🌡️', h3: 'Humidity & Mold Protection', desc: 'Summer humidity creates ideal conditions for mold growth in AC vents, bathrooms, and upholstery. Our seasonal cleaning plans include mold prevention treatments and deep sanitization.' },
               { icon: '🍃', h3: 'Heat-Resistant Surface Care', desc: 'Extreme heat affects marble, wood, and fabric differently in Dubai. Our material-specific treatments protect surfaces from UAE\'s climate while restoring their original appearance.' },
@@ -260,7 +260,7 @@ export default function AboutPage() {
               { q: 'What areas in Dubai does Madinat Alhaya service?', a: 'We serve all major Dubai areas including Dubai Marina, JBR, Downtown, Business Bay, Jumeirah, Arabian Ranches, Palm Jumeirah, JLT, JVC, Silicon Oasis, and Deira. We also cover Abu Dhabi, Sharjah, Ajman, RAK, Fujairah, and Umm Al Quwain.' },
               { q: 'Are your cleaning products safe for children and pets?', a: 'Absolutely. We use only eco-friendly, non-toxic, biodegradable cleaning solutions. All products meet international safety standards and are completely safe for children, pets, and allergy sufferers.' },
               { q: 'Does Madinat Alhaya offer same-day cleaning services?', a: 'Yes, same-day services are available based on availability. Contact us via WhatsApp or phone, describe your requirement, and we will deploy a team the same day whenever possible.' },
-              { q: 'How does Madinat Alhaya handle Dubai\'s sand and dust problems?', a: 'We use HEPA-filtered vacuums, industrial extraction for carpets and upholstery, and specialized AC vent cleaning. Post-sandstorm deep cleans are recommended to remove fine desert dust from every surface.' },
+              { q: 'How does Madinat Alhaya handle Dubai\'s sand and dust problems?', a: 'We use strong vacuum extraction for fine sand, deep extraction for carpets and upholstery, and careful cleaning of AC vents. Post-sandstorm deep cleans are recommended to remove fine desert dust from every surface.' },
             ].map((faq, i) => (
               <details key={i} className="pg-faq-item">
                 <summary className="pg-faq-summary">

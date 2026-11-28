@@ -52,7 +52,7 @@ const comboIntros: Record<string, ComboIntro> = {
     metaDescription: "Sofa cleaning on Palm Jumeirah — fabric-matched cleaning and leather conditioning for frond villas and Shoreline apartments. Same-day booking available.",
   },
   'dubai-al-barsha-sofa-cleaning': {
-    intro: "Al Barsha's family villas and apartment blocks across Al Barsha 1, 2 and 3 are established enough that many residents book sofa cleaning on a set schedule rather than only when something spills — usually every 4-6 months, shorter for households with young children or pets. Our process removes embedded dust with pre-treatment spray and hot-water extraction, and covers fabric, microfiber and leather sofas with the correct method for each. Al Barsha is one of the areas where we also bundle carpet cleaning into the same visit at a better combined rate, and quotes are transparent with no hidden costs added afterward.",
+    intro: "Al Barsha's family villas and apartment blocks across Al Barsha 1, 2 and 3 are established enough that many residents book sofa cleaning on a set schedule rather than only when something spills — usually every 4-6 months, shorter for households with young children or pets. Our process removes embedded dust with pre-treatment spray and hot-water extraction, and covers fabric, microfiber and leather sofas with the correct method for each. Al Barsha is one of the areas where we also bundle carpet cleaning into the same visit, and quotes are free on WhatsApp.",
     metaDescription: "Sofa cleaning in Al Barsha, Dubai — trusted by families across Al Barsha 1-3, bundled carpet cleaning available. Free quote via WhatsApp today.",
   },
   'dubai-bur-dubai-sofa-cleaning': {
@@ -297,11 +297,11 @@ const comboIntros: Record<string, ComboIntro> = {
     metaDescription: "Carpet cleaning in Al Nahda, Sharjah — recommended every 6-12 months for this high-density district. Same-day service, free quote.",
   },
   'sharjah-al-majaz-carpet-cleaning': {
-    intro: "Al Majaz's waterfront apartments near Khalid Lagoon face the same humid microclimate that affects sofas here, and carpets absorb that moisture just as readily — which is why we recommend carpet cleaning every 6 months for Al Majaz residences rather than the usual annual cycle. Hot-water steam extraction pulls both moisture and embedded dust out of the pile in one pass, with the carpet dry and usable within 1-2 hours afterward. Buhaira Corniche apartments and villas near the Al Majaz Amphitheatre are all covered, and carpet cleaning can be paired with sofa cleaning in the same visit for a better combined rate.",
+    intro: "Al Majaz's waterfront apartments near Khalid Lagoon face the same humid microclimate that affects sofas here, and carpets absorb that moisture just as readily — which is why we recommend carpet cleaning every 6 months for Al Majaz residences rather than the usual annual cycle. Hot-water steam extraction pulls both moisture and embedded dust out of the pile in one pass, with the carpet dry and usable within 1-2 hours afterward. Buhaira Corniche apartments and villas near the Al Majaz Amphitheatre are all covered, and carpet cleaning can be paired with sofa cleaning in the same visit.",
     metaDescription: "Carpet cleaning in Al Majaz, Sharjah — recommended every 6 months for waterfront humidity near Khalid Lagoon. Free WhatsApp quote.",
   },
   'sharjah-al-qasimia-carpet-cleaning': {
-    intro: "Al Qasimia's dense apartment buildings near Sharjah's city centre generate carpets that need regular steam extraction to stay allergen-free, especially with the desert dust that settles fast in this central location. Our hot-water steam extraction pulls embedded sand and grime from the pile in a single pass, dry-vacuumed first, with spot treatment for stubborn marks. Carpets are usable again within 1-2 hours. Same-day service is usually available, and we offer a combined rate when booked with sofa cleaning on the same visit.",
+    intro: "Al Qasimia's dense apartment buildings near Sharjah's city centre generate carpets that need regular steam extraction to stay allergen-free, especially with the desert dust that settles fast in this central location. Our hot-water steam extraction pulls embedded sand and grime from the pile in a single pass, dry-vacuumed first, with spot treatment for stubborn marks. Carpets are usable again within 1-2 hours. Same-day service is usually available, and carpet and sofa cleaning can be booked for the same visit.",
     metaDescription: "Carpet cleaning in Al Qasimia, Sharjah — steam extraction for dense central apartments, same-day WhatsApp booking.",
   },
   'sharjah-al-khan-carpet-cleaning': {
@@ -630,7 +630,7 @@ const comboIntros: Record<string, ComboIntro> = {
     metaDescription: "Villa deep cleaning in Kalba, Fujairah — eco-friendly full-property service for this coastal community. Free WhatsApp quote.",
   },
   'umm-al-quwain-uaq-city-villa-deep-cleaning': {
-    intro: "UAQ City's family villas and Free Trade Zone properties get the same big-city deep cleaning standard we bring across the UAE — kitchen degreasing, bathroom steam disinfection, AC vent sanitization and floor restoration — at local-friendly UAQ pricing. Villa deep cleaning is available throughout UAQ City, covering all rooms, kitchen, bathrooms and upholstery in a single visit rather than spreading the job across multiple appointments. WhatsApp us for a free quote, and ask about bundling sofa or carpet cleaning into the same booking for a better combined rate on your UAQ City villa.",
+    intro: "UAQ City's family villas and Free Trade Zone properties get the same big-city deep cleaning standard we bring across the UAE — kitchen degreasing, bathroom steam disinfection, AC vent sanitization and floor restoration — at local-friendly UAQ pricing. Villa deep cleaning is available throughout UAQ City, covering all rooms, kitchen, bathrooms and upholstery in a single visit rather than spreading the job across multiple appointments. WhatsApp us for a free quote, and ask about bundling sofa or carpet cleaning into the same booking for your UAQ City villa.",
     metaDescription: "Villa deep cleaning in UAQ City — full-property service at local-friendly pricing. Free WhatsApp quote, bundled packages available.",
   },
   'umm-al-quwain-falaj-al-mualla-villa-deep-cleaning': {
@@ -843,7 +843,7 @@ const comboIntros: Record<string, ComboIntro> = {
     metaDescription: "Marble polishing in Kalba, Fujairah — restoration with sealing suited to this coastal community. Free assessment, WhatsApp quote.",
   },
   'umm-al-quwain-uaq-city-marble-polishing': {
-    intro: "UAQ City's family villas and Free Trade Zone properties include marble flooring that benefits from the same diamond abrasive restoration we offer across the UAE, at pricing suited to Umm Al Quwain's local market. We assess the marble's current condition on-site — grinding for deeper scratches, honing for a matte finish, or full polishing for high-gloss shine — before confirming a quote. Marble polishing is available throughout UAQ City, and villa deep cleaning can be bundled into the same visit for a better combined rate. WhatsApp us for a free assessment of your UAQ City property.",
+    intro: "UAQ City's family villas and Free Trade Zone properties include marble flooring that benefits from the same diamond abrasive restoration we offer across the UAE, at pricing suited to Umm Al Quwain's local market. We assess the marble's current condition on-site — grinding for deeper scratches, honing for a matte finish, or full polishing for high-gloss shine — before confirming a quote. Marble polishing is available throughout UAQ City, and villa deep cleaning can be bundled into the same visit. WhatsApp us for a free assessment of your UAQ City property.",
     metaDescription: "Marble polishing in UAQ City — diamond abrasive restoration at local-friendly pricing. Free WhatsApp assessment today.",
   },
   'umm-al-quwain-falaj-al-mualla-marble-polishing': {
@@ -916,7 +916,7 @@ const comboIntros: Record<string, ComboIntro> = {
     metaDescription: "Floor cleaning in Mirdif — rotary scrubbing and grout deep cleaning built for eastern Dubai's desert sand. Free WhatsApp quote.",
   },
   'dubai-umm-suqeim-floor-cleaning': {
-    intro: "Umm Suqeim's beachside villas across Umm Suqeim 1, 2 and 3 face a specific floor problem that inland areas don't: coastal humidity means dust arrives damp and sets into grout lines instead of sweeping away, while salt in the air speeds up dulling on natural stone. Our floor cleaning here uses rotary scrubbing with a dedicated grout pass on tiled sections, restoring the tile lines that mopping alone can't reach. If your floors are marble or another natural stone that's gone dull rather than dirty, that needs polishing rather than cleaning, and we'll tell you which one applies during the assessment. Villa floor and sofa cleaning can be combined in one visit for a better combined rate.",
+    intro: "Umm Suqeim's beachside villas across Umm Suqeim 1, 2 and 3 face a specific floor problem that inland areas don't: coastal humidity means dust arrives damp and sets into grout lines instead of sweeping away, while salt in the air speeds up dulling on natural stone. Our floor cleaning here uses rotary scrubbing with a dedicated grout pass on tiled sections, restoring the tile lines that mopping alone can't reach. If your floors are marble or another natural stone that's gone dull rather than dirty, that needs polishing rather than cleaning, and we'll tell you which one applies during the assessment. Villa floor and sofa cleaning can be combined in one visit.",
     metaDescription: "Floor cleaning in Umm Suqeim at your villa: machine scrubbing for tile and stone, a grout pass for damp-set dust, marble checked. Free WhatsApp quote.",
     title: 'Floor Cleaning Umm Suqeim | Tile & Grout Scrubbing',
   },

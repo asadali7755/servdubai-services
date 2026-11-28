@@ -174,7 +174,7 @@ const handWrittenBlogPosts: BlogPost[] = [
         bullets: [
           'Sofas & upholstery — every 6 months (every 3–4 months with kids, pets or allergies).',
           'Carpets & rugs — every 6–12 months, plus spot-treat spills immediately.',
-          'Mattresses — every 6 months for UV-C sanitization and dust-mite removal.',
+          'Mattresses — every 6 months for deep cleaning and dust-mite removal.',
           'Curtains — once a year, or more in high-dust areas near construction.',
         ],
       },
