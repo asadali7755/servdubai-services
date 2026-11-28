@@ -98,10 +98,10 @@ leoali851@gmail.com.
 
 | Publisher | Sent (date, how) | Status | Reply | Added? | Link URL |
 |---|---|---|---|---|---|
-| Bayut (#1-3) | 20 Nov 2026, email from leoali851 to esupport@bayut.com (cc marbleprodxb) | Sent (their contact form is broken: "Message not sent", no request goes out). Asked support to forward it to MyBayut editorial | | | |
+| Bayut (#1-3) | 20 Nov 2026, email from leoali851 to esupport@bayut.com (cc marbleprodxb); follow-up 28 Nov on ticket 4297919 with corrected hours | Sent (their contact form is broken: "Message not sent", no request goes out). Asked support to forward it to MyBayut editorial | | | |
 | dubizzle (#7-10) | 20 Nov 2026, support form (Any Other Suggestion, Property Section) | Waiting: dubizzle sent a verification email to marbleprodxb@gmail.com; the request is submitted only after that link is clicked | | | |
-| Nubia Magazine (#11) | 20 Nov 2026, email from leoali851 (cc nubiamagazinegroup, marbleprodxb) | Sent | | | |
-| HowUAE (#13) | 20 Nov 2026, email from leoali851 to content@dominate.online (cc marbleprodxb) | Sent | | | |
+| Nubia Magazine (#11) | 20 Nov 2026, email from leoali851 (cc nubiamagazinegroup, marbleprodxb); follow-up 28 Nov with corrected hours | Sent | | | |
+| HowUAE (#13) | 20 Nov 2026, email from leoali851 to content@dominate.online (cc marbleprodxb); follow-up 28 Nov with corrected hours | Sent | | | |
 | Property Finder (#4-6) | | Not sent: LinkedIn note to Nadeen Qadadeh, from the user's own account | | | |
 | UAE Contractors Hub (#15) | | Dropped: site shows "Deployment Paused" (20 Nov 2026) | | | |
 
@@ -118,3 +118,27 @@ emails said Monday to Sunday 8 AM to 10 PM, which was wrong).
 | Cybo | Existing listing (71 reviews) edited: old Al Nahda address, servedubai.com and wrong hours replaced; WhatsApp and description added. Not claimed. | Edit submitted, may be moderated |
 | Foursquare | New place, pin on Tamani Arts Offices: https://app.foursquare.com/v/madinat-alhaya-building-cleaning-services/6b01c3bf99166055afcca8c1 | Live; website and description edit in review |
 | Connect.ae | | Dropped: domain does not resolve |
+
+No replies by 28 Nov (only Bayut's auto-ack). Next check: 5 Dec; after that,
+stop following up and move on.
+
+## December 2026 directories (owner or user does the sign-up, about 10 min each)
+
+No listing found for Madinat Alhaya on these (search, 28 Nov 2026).
+
+| # | Directory | Why | How | Status |
+|---|---|---|---|---|
+| 1 | [Bing Places](https://www.bingplaces.com/) | Bing Maps; Bing results also feed ChatGPT and Copilot search | Sign in with a Microsoft account, choose "Import from Google Business Profile", sign in with the GBP Google account, pick Madinat Alhaya (and Marble polishing for marblepro) | To do |
+| 2 | [Apple Business Connect](https://businessconnect.apple.com/) | Apple Maps and Siri on iPhones | Sign in with an Apple ID, "Add location", verify by phone call to +971 55 127 5545 | To do |
+| 3 | [2GIS Dubai](https://2gis.ae/) | Map app popular in the UAE | "Add organization" on the 2GIS site or app, needs a phone check | To do |
+| 4 | [HiDubai](https://www.hidubai.com/) | Dubai business directory, strong in local search | "List your business" (free), email or phone check | To do |
+
+Details to enter (same everywhere): Madinat Alhaya Building Cleaning Services;
+Office 718, Tamani Art Tower, Business Bay, Dubai; +971 55 127 5545 (call and
+WhatsApp); https://servedubai.ae; Monday to Saturday 9 AM to 10 PM, Sunday
+closed; category: cleaning service / house cleaning service. Short
+description: "Sofa, carpet, mattress and curtain cleaning, villa and apartment
+deep cleaning, kitchen and office cleaning, marble polishing and car interior
+cleaning at your home or office across all seven emirates. Trained,
+background-checked cleaners and eco-friendly products that are safe for kids
+and pets. Same-day slots and free quotes on WhatsApp."
