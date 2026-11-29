@@ -110,6 +110,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         }}
       />
 
+      {/* Metricool web analytics. lazyOnload: loads after the page is idle so it does not slow it down. */}
+      <Script
+        id="metricool-tracker"
+        strategy="lazyOnload"
+        dangerouslySetInnerHTML={{
+          __html: `function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"bfa12fed0c531c708128347dbbbfdffb"})});`,
+        }}
+      />
+
       <body className="min-h-screen flex flex-col theme-body">
         {/* GTM — noscript fallback (body start) */}
         <noscript>
