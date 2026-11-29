@@ -913,7 +913,8 @@ const comboIntros: Record<string, ComboIntro> = {
 
   'dubai-mirdif-floor-cleaning': {
     intro: "Mirdif sits on Dubai's eastern edge close to open desert, and that means more fine, abrasive sand reaches homes here than in areas further into the city — settling into tiled floors and grout lines rather than staying airborne. Our floor cleaning in Mirdif uses rotary scrubbing machines with full extraction, matched to your specific floor type, plus a dedicated grout pass with narrow brush heads that's what actually restores the original colour of tile lines. Villa floors across Mirdif City Centre, Uptown Mirdif and Mushrif Park are usually large, so we quote after confirming floor area and type rather than publishing a flat rate. Machine scrubbing every six to twelve months keeps grout from staining permanently.",
-    metaDescription: "Floor cleaning in Mirdif — rotary scrubbing and grout deep cleaning built for eastern Dubai's desert sand. Free WhatsApp quote.",
+    metaDescription: "Floor cleaning company in Mirdif: machine scrubbing at your villa, a grout pass for sand-darkened lines, ground floors done room by room. Free quote.",
+    title: 'Floor Cleaning Company in Mirdif | Tile & Grout',
   },
   'dubai-umm-suqeim-floor-cleaning': {
     intro: "Umm Suqeim's beachside villas across Umm Suqeim 1, 2 and 3 face a specific floor problem that inland areas don't: coastal humidity means dust arrives damp and sets into grout lines instead of sweeping away, while salt in the air speeds up dulling on natural stone. Our floor cleaning here uses rotary scrubbing with a dedicated grout pass on tiled sections, restoring the tile lines that mopping alone can't reach. If your floors are marble or another natural stone that's gone dull rather than dirty, that needs polishing rather than cleaning, and we'll tell you which one applies during the assessment. Villa floor and sofa cleaning can be combined in one visit.",

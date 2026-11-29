@@ -8,6 +8,7 @@
  */
 export const PAGE_UPDATES: Record<string, string> = {
   '/dubai/umm-suqeim/floor-cleaning': '2026-11-28',
+  '/dubai/mirdif/floor-cleaning': '2026-11-29',
   '/about': '2026-11-28',
   '/websites': '2026-11-28',
   '/services/mattress-cleaning': '2026-11-28',

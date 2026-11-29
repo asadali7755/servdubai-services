@@ -333,6 +333,9 @@ export const DUBAI_COMBO_EXTRAS: Record<string, ComboExtra> = {
       { question: 'Can grey grout be brought back to its original colour?', answer: 'In most villas, yes. A dedicated grout pass removes the soil absorbed into the lines. Very old or damaged grout may need regrouting.' },
       { question: 'Do you clean outdoor tiles and driveways in Mirdif?', answer: 'Outdoor tiled areas can be added. Tell us the approximate size when booking.' },
       { question: 'How often should villa floors be machine cleaned?', answer: 'Every six to twelve months is usually enough to stop grout from staining permanently.' },
+      { question: 'Why does so much sand get onto floors in Mirdif?', answer: 'Mirdif is on the eastern edge of Dubai, close to open desert, so fine sand blows in through doors, windows and on shoes. Sand is abrasive. When it is walked across tile or stone it scratches the surface and grinds into the grout. Machine scrubbing lifts it out, and dry-mopping before wet-mopping between visits stops it spreading.' },
+      { question: 'Why has my grout turned dark when the tiles still look clean?', answer: 'Grout is porous, and tiles are not. Each time you mop, dirty water and fine sand soak into the grout lines and dry there, so the lines darken over months while the tiles wipe clean. Mopping cannot reach that soil. A separate grout pass with narrow brushes takes it out.' },
+      { question: 'Can you clean only the ground floor of my villa?', answer: 'Yes. The ground floor usually takes the most sand and foot traffic, from the entrance, majlis and kitchen, so many Mirdif families start there. We work room by room so you can keep using the rest of the villa. Send the floor size and a few photos on WhatsApp for a free quote.' },
     ],
   },
   'dubai-umm-suqeim-floor-cleaning': {
