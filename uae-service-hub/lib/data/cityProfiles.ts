@@ -26,6 +26,12 @@ export interface CityProfile {
   tips: [string, string, string]
   /** one line on access / timing / logistics for a visit here */
   visit: string
+  /**
+   * Optional short paragraph that sends readers to one service x area page,
+   * so the area page and that page don't compete for the same search.
+   * Rendered as: before + <Link href>{anchor}</Link> + after.
+   */
+  serviceLink?: { before: string; anchor: string; href: string; after: string }
 }
 
 import { DUBAI_PROFILES } from './cityProfiles.dubai'

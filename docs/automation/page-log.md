@@ -4,3 +4,4 @@
 
 2026-11-28 | S01 | https://servedubai.ae/dubai/umm-suqeim/floor-cleaning | New title and meta around "floor cleaning Umm Suqeim" (via a new optional per-combo title override) and 3 Umm Suqeim FAQs on sea humidity, marble vs tile and job duration.
 2026-11-29 | S02 | https://servedubai.ae/dubai/mirdif/floor-cleaning | New title and meta around "floor cleaning company in Mirdif" and 3 Mirdif FAQs on desert sand, grout darkening and villa ground floors.
+2026-12-01 | S03 | https://servedubai.ae/dubai/umm-suqeim | Added a short paragraph linking to /dubai/umm-suqeim/floor-cleaning with the anchor "floor cleaning in Umm Suqeim" (via a new optional serviceLink field on area profiles).

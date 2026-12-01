@@ -246,5 +246,11 @@ export const DUBAI_PROFILES: Record<string, CityProfile> = {
       'Book floor and sofa cleaning together so furniture only has to be moved once.',
     ],
     visit: 'We usually work through ground floors first; let us know if a room needs to stay usable during the day.',
+    serviceLink: {
+      before: 'Looking only for floor work? Our page on ',
+      anchor: 'floor cleaning in Umm Suqeim',
+      href: '/dubai/umm-suqeim/floor-cleaning',
+      after: ' explains how we machine-scrub tiles, clean grout lines and look after marble in beachside villas, with answers to the questions Umm Suqeim homeowners ask most.',
+    },
   },
 }

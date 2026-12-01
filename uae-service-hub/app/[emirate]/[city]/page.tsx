@@ -206,6 +206,13 @@ export default async function CityPage({ params }: Props) {
           <p className="dn-p dn-dropcap">{local.localDescription}</p>
           <p className="dn-p">{profile.story[0]}</p>
           <p className="dn-p">{profile.story[1]}</p>
+          {profile.serviceLink && (
+            <p className="dn-p">
+              {profile.serviceLink.before}
+              <Link href={profile.serviceLink.href}>{profile.serviceLink.anchor}</Link>
+              {profile.serviceLink.after}
+            </p>
+          )}
         </Reveal>
       </div>
     </section>
