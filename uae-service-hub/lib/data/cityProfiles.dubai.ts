@@ -227,6 +227,12 @@ export const DUBAI_PROFILES: Record<string, CityProfile> = {
       'Have grout machine-cleaned once or twice a year to stop it darkening permanently.',
     ],
     visit: 'Villa jobs in Mirdif usually start in the morning; the team brings floor machines that run on a standard socket.',
+    serviceLink: {
+      before: 'Need only your floors done? Our page on ',
+      anchor: 'floor cleaning in Mirdif',
+      href: '/dubai/mirdif/floor-cleaning',
+      after: ' explains how we lift desert sand from tiles, bring grey grout lines back to colour and work through villa ground floors room by room, with answers to the questions Mirdif families ask most.',
+    },
   },
 
   'dubai-umm-suqeim': {
