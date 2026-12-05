@@ -35,5 +35,9 @@
     "eslint-config-next": "16.4.6",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "overrides": {
+    "flatted": "^3.6.1",
+    "cross-spawn": "^7.1.2"
   }
 }
