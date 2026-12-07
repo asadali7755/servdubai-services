@@ -49,7 +49,8 @@ const comboIntros: Record<string, ComboIntro> = {
   },
   'dubai-palm-jumeirah-sofa-cleaning': {
     intro: "Palm Jumeirah's frond villas and Shoreline and Tiara apartments tend toward designer upholstery — leather, linen blends, and fabrics chosen to match a specific interior rather than off-the-shelf furniture — which means our technicians assess the material before a single product is used. Sofa cleaning on Palm Jumeirah pairs hot-water extraction with leather conditioning where needed, protecting against the cracking that Dubai's heat and coastal humidity can cause over time. We work with the discretion the island's residences expect, bringing all machinery ourselves and confirming pricing in advance. Same-day service is available for most fronds and The Crescent.",
-    metaDescription: "Sofa cleaning on Palm Jumeirah — fabric-matched cleaning and leather conditioning for frond villas and Shoreline apartments. Same-day booking available.",
+    metaDescription: "Sofa cleaning on Palm Jumeirah for designer fabrics, linen and leather. Done at your villa or apartment, fabric tested first. Free WhatsApp quote.",
+    title: 'Sofa Cleaning Palm Jumeirah | Designer Fabrics',
   },
   'dubai-al-barsha-sofa-cleaning': {
     intro: "Al Barsha's family villas and apartment blocks across Al Barsha 1, 2 and 3 are established enough that many residents book sofa cleaning on a set schedule rather than only when something spills — usually every 4-6 months, shorter for households with young children or pets. Our process removes embedded dust with pre-treatment spray and hot-water extraction, and covers fabric, microfiber and leather sofas with the correct method for each. Al Barsha is one of the areas where we also bundle carpet cleaning into the same visit, and quotes are free on WhatsApp.",

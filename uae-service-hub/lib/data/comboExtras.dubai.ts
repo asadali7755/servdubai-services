@@ -78,6 +78,8 @@ export const DUBAI_COMBO_EXTRAS: Record<string, ComboExtra> = {
       { question: 'Can you work with our villa manager on the Palm?', answer: 'Yes. Many Palm visits are arranged directly with the house or villa manager. We confirm the time, rooms and access with them.' },
       { question: 'Do you clean outdoor lounge cushions by the pool?', answer: 'Yes, fabric covers can be cleaned on site and dried in shade before going back on the loungers.' },
       { question: 'Are your products safe on linen and natural fabrics?', answer: 'We test a hidden area first and choose a method for the fibre. Natural fabrics are cleaned with gentle, low-moisture methods.' },
+      { question: 'How long does a sofa take to dry in a sea-facing Palm apartment?', answer: 'Sea air is humid, so fabric dries more slowly here than inland. We use low-moisture methods on delicate fabrics and extract as much water as we can. Keep the air conditioning on and the balcony doors closed after the visit, and most sofas are dry the same day.' },
+      { question: 'Can you get beach sand out of sofa cushions?', answer: 'Yes. On the Palm, fine sand comes in from the beach and pool deck and settles into seams and under cushions. Sand rubs against fibres every time someone sits down and wears the fabric thin. We vacuum the seams, crevices and cushion bases first, then clean the fabric.' },
     ],
   },
   'dubai-al-barsha-sofa-cleaning': {
