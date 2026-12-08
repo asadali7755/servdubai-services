@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import { Resend } from 'resend'
+import { spamReasons, looksLikeSpam } from '../../../lib/spamCheck'
 
 // Leads are delivered by email only (the old Supabase database was removed Oct 2026).
 // The client is created per request so `next build` works without env vars (e.g. Vercel Preview).
@@ -22,6 +23,10 @@ export async function POST(req: Request) {
 
     const timestamp = new Date().toLocaleString('en-AE', { timeZone: 'Asia/Dubai' })
 
+    // Flag, never drop: a flagged lead is still emailed with [SPAM?] in front.
+    const reasons = spamReasons(String(raw.phone), `${raw.name} ${raw.message}`)
+    const spam = looksLikeSpam(reasons)
+
     // Send email via Resend
     try {
       // resend.emails.send() reports failures in `error` instead of throwing — log them
@@ -30,7 +35,7 @@ export async function POST(req: Request) {
         // the boss which website the lead came from.
         from: process.env.ENQUIRY_FROM || 'ServeDubai Website <leads@mail.marblepro.ae>',
         to: process.env.ENQUIRY_TO || 'marbleprodxb@gmail.com',
-        subject: `New Lead — ${service} | ServeDubai.ae`,
+        subject: `${spam ? '[SPAM?] ' : ''}New Lead — ${service} | ServeDubai.ae`,
         html: `
           <div style="font-family:sans-serif;max-width:560px;margin:0 auto;padding:32px;background:#f9f6f1;border-radius:12px;">
             <div style="text-align:center;margin-bottom:24px;">
@@ -38,6 +43,10 @@ export async function POST(req: Request) {
               <p style="margin:0;font-size:14px;color:#c9a84c;font-weight:600;">from servedubai.ae</p>
             </div>
             <table style="width:100%;border-collapse:collapse;">
+              ${spam ? `<tr>
+                <td style="padding:12px 0;border-bottom:1px solid #e8e0d0;color:#b91c1c;width:120px;font-size:14px;">Spam check</td>
+                <td style="padding:12px 0;border-bottom:1px solid #e8e0d0;font-weight:700;color:#b91c1c;font-size:14px;">${esc('Looks like spam: ' + reasons.join(', '))}</td>
+              </tr>` : ''}
               <tr>
                 <td style="padding:12px 0;border-bottom:1px solid #e8e0d0;color:#666;width:120px;font-size:14px;">Source</td>
                 <td style="padding:12px 0;border-bottom:1px solid #e8e0d0;font-weight:700;color:#c9a84c;font-size:14px;">servedubai.ae</td>
