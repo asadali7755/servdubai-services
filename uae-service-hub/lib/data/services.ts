@@ -233,7 +233,7 @@ We handle all sofa types: L-shaped, sectional, 3-seater, corner sofas, fabric re
     ],
     images: ['/images/services/leather-sofa-cleaning-dubai.webp'],
     availableInEmirates: ALL_EMIRATES,
-    externalWebsite: { name: 'Sofa Shampooing Dubai', url: 'https://sofashampooingdubai.com' },
+    externalWebsite: { name: 'Sofa Shampooing Dubai', url: 'https://sofashampooingdubai.com/' },
   },
   {
     id: 'carpet-cleaning',
@@ -400,7 +400,7 @@ A clean carpet is the foundation of a healthy UAE home, wherever you live betwee
     ],
     images: ['/images/services/carpet-cleaning.webp'],
     availableInEmirates: ALL_EMIRATES,
-    externalWebsite: { name: 'Carpet Cleaning Dubai', url: 'https://carpetcleaningdubai.com' },
+    externalWebsite: { name: 'Carpet Cleaning Dubai', url: 'https://www.carpetcleaningdubai.com/' },
   },
   {
     id: 'mattress-cleaning',
@@ -1808,7 +1808,7 @@ We work on all marble surfaces — floors, walls, countertops, staircases, bathr
     ],
     images: ['/images/services/marble-polishing.webp'],
     availableInEmirates: ALL_EMIRATES,
-    externalWebsite: { name: 'Marble Pro UAE', url: 'https://marblepro.ae' },
+    externalWebsite: { name: 'Marble Pro UAE', url: 'https://www.marblepro.ae/' },
   },
   {
     id: 'floor-cleaning',
