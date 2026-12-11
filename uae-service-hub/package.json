@@ -38,6 +38,7 @@
   },
   "overrides": {
     "flatted": "^3.6.1",
-    "cross-spawn": "^7.1.2"
+    "cross-spawn": "^7.1.2",
+    "js-yaml": "^4.3.3"
   }
 }
