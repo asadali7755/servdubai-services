@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import { wikiForTopic, serviceForTopic } from '@/lib/data/wikiLinks'
 import type { Metadata } from 'next'
 import Image from 'next/image'
@@ -16,7 +17,7 @@ import {
 } from '@/lib/utils/seo'
 import { getWhatsAppLink } from '@/lib/utils/whatsapp'
 import { SITE_CONFIG } from '@/lib/data/constants'
-import QuoteCard from '@/components/QuoteCard'
+import BlogBookingBox from '@/components/BlogBookingBox'
 
 type Props = { params: Promise<{ slug: string }> }
 export const dynamicParams = false
@@ -125,7 +126,8 @@ export default async function BlogPostPage({ params }: Props) {
 
         {/* Sections */}
         {post.sections.map((sec, i) => (
-          <div key={i} className="bp-section">
+          <Fragment key={i}>
+          <div className="bp-section">
             <h2 className="city-crumb-cur bp-section-h2">{sec.heading}</h2>
             {sec.body?.map((p, j) => (
               <p key={j} className="blog-p bp-p">{p}</p>
@@ -141,6 +143,10 @@ export default async function BlogPostPage({ params }: Props) {
               </ul>
             )}
           </div>
+          {i === Math.min(1, post.sections.length - 1) && (
+            <BlogBookingBox id="blog-booking-mid" source={post.title} />
+          )}
+          </Fragment>
         ))}
 
         {/* Cost table */}
@@ -173,12 +179,12 @@ export default async function BlogPostPage({ params }: Props) {
         {/* CTA */}
         <div className="city-cta-block rounded-xl p-8 text-center bp-cta-block">
           <h2 className="text-2xl font-bold text-white mb-2" style={{ fontFamily: 'var(--font-josefin)' }}>Get a Free Quote Today</h2>
-          <p className="text-gray-400 mb-6">Same-day service across Dubai &amp; all UAE Emirates · Transparent pricing</p>
+          <p className="text-gray-400 mb-6">Service across Dubai &amp; all UAE Emirates · Clear pricing before we start</p>
           <div className="bp-cta-btns">
             <a href={getWhatsAppLink()} target="_blank" rel="noopener noreferrer" className="inline-block px-8 py-4 rounded-full font-semibold text-lg bp-cta-wa">WhatsApp Now</a>
             <a href={`tel:${SITE_CONFIG.phone}`} className="inline-block px-8 py-4 rounded-full font-semibold text-lg bp-cta-call">Call {SITE_CONFIG.phone}</a>
           </div>
-          <QuoteCard id="quote-blog-post" source={`Blog post — ${post.title}`} className="page-quote-card" />
+          <BlogBookingBox id="blog-booking-end" source={post.title} heading="Book your cleaning now" />
         </div>
 
         {/* FAQ */}

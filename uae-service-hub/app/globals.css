@@ -4809,3 +4809,13 @@ html[dir="rtl"] a[href^="tel:"] { direction: ltr; unicode-bidi: isolate; }
 .ar-area-links { display: flex; flex-wrap: wrap; gap: 6px 14px; }
 .ar-area-links a { font-size: .92rem; color: inherit; opacity: .85; text-decoration: none; }
 .ar-area-links a:hover { opacity: 1; text-decoration: underline; }
+
+/* Blog booking box (components/BlogBookingBox.tsx): emails the lead and opens WhatsApp */
+.bbx-card { max-width: 560px; margin: 2rem auto; border: 1px solid rgba(201,168,76,0.45); }
+.bbx-note { font-size: 0.85rem; color: rgba(246,241,232,0.7); margin: 0 0 0.9rem; line-height: 1.5; }
+.bbx-grid { grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+.bbx-grid .bbx-err, .bbx-grid .bbx-btn { grid-column: 1 / -1; }
+.bbx-err { color: #e53e3e; font-size: 0.8rem; }
+.bbx-btn { display: flex; align-items: center; justify-content: center; width: 100%; padding: 0.85rem 1rem; font-weight: 700; text-decoration: none; }
+[data-theme="light"] .bbx-note { color: rgba(26,21,16,0.7); }
+@media (max-width: 560px) { .bbx-grid { grid-template-columns: 1fr; } }

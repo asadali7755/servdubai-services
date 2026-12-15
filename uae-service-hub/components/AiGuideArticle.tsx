@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import WhatsAppButton from '@/components/WhatsAppButton'
+import BlogBookingBox from '@/components/BlogBookingBox'
 import { getWhatsAppLink } from '@/lib/utils/whatsapp'
 import { SITE_CONFIG } from '@/lib/data/constants'
 import type { AiGuide } from '@/lib/data/aiGuides'
@@ -52,7 +53,29 @@ export default function AiGuideArticle({ guide }: { guide: AiGuide }) {
 
         {/* ── Floating article card ── */}
         <div className="aig-canvas">
-          <div className="aig-body" dangerouslySetInnerHTML={{ __html: guide.bodyHtml }} />
+          {(() => {
+            // Put the booking box in the middle of the article (before the 2nd <h2>),
+            // where readers still are; short guides get it after the body.
+            const html = guide.bodyHtml
+            const first = html.search(/<h2[\s>]/i)
+            const second = first >= 0 ? html.slice(first + 3).search(/<h2[\s>]/i) : -1
+            const cut = second >= 0 ? first + 3 + second : -1
+            if (cut < 0) {
+              return (
+                <>
+                  <div className="aig-body" dangerouslySetInnerHTML={{ __html: html }} />
+                  <BlogBookingBox id="blog-booking-mid" source={guide.title} />
+                </>
+              )
+            }
+            return (
+              <>
+                <div className="aig-body" dangerouslySetInnerHTML={{ __html: html.slice(0, cut) }} />
+                <BlogBookingBox id="blog-booking-mid" source={guide.title} />
+                <div className="aig-body" dangerouslySetInnerHTML={{ __html: html.slice(cut) }} />
+              </>
+            )
+          })()}
           {(() => {
             const wiki = wikiForTopic(`${guide.slug} ${guide.title}`)
             return (
@@ -65,7 +88,7 @@ export default function AiGuideArticle({ guide }: { guide: AiGuide }) {
           {/* CTA */}
           <div className="aig-cta">
             <h2>Get a Free Quote Today</h2>
-            <p>Same-day professional service across Dubai &amp; all UAE Emirates · Transparent pricing</p>
+            <p>Professional cleaning across Dubai &amp; all UAE Emirates · Clear pricing before we start</p>
             <div className="aig-cta-btns">
               <a href={getWhatsAppLink()} target="_blank" rel="noopener noreferrer" className="aig-btn-wa">WhatsApp Now</a>
               <a href={`tel:${SITE_CONFIG.phone}`} className="aig-btn-call">Call {SITE_CONFIG.phone}</a>
