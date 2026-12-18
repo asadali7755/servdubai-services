@@ -7,6 +7,17 @@ import { spamReasons, looksLikeSpam } from '../../../lib/spamCheck'
 const esc = (v: unknown) =>
   String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!))
 
+// Turn what the visitor typed (050 123 4567, 501234567, +971 50…, 00971…) into
+// international digits so the email's WhatsApp / Call buttons work.
+const toIntl = (v: unknown) => {
+  let d = String(v ?? '').replace(/[^0-9]/g, '')
+  if (d.startsWith('00')) d = d.slice(2)
+  if (d.startsWith('971')) return d
+  if (/^0[1-9]\d{7,8}$/.test(d)) return '971' + d.slice(1) // 05x / 04x local format
+  if (/^5\d{8}$/.test(d)) return '971' + d // mobile typed without the 0
+  return d
+}
+
 export async function POST(req: Request) {
   const resend = new Resend(process.env.RESEND_API_KEY ?? '')
   try {
@@ -20,6 +31,7 @@ export async function POST(req: Request) {
     const phone = esc(raw.phone).slice(0, 40)
     const service = esc(raw.service).slice(0, 120)
     const message = esc(raw.message).slice(0, 2000)
+    const intl = toIntl(raw.phone)
 
     const timestamp = new Date().toLocaleString('en-AE', { timeZone: 'Asia/Dubai' })
 
@@ -62,7 +74,7 @@ export async function POST(req: Request) {
               <tr>
                 <td style="padding:12px 0;border-bottom:1px solid #e8e0d0;color:#666;font-size:14px;">Phone</td>
                 <td style="padding:12px 0;border-bottom:1px solid #e8e0d0;font-weight:600;color:#1a1208;font-size:14px;">
-                  <a href="tel:${phone}" style="color:#1a1208;text-decoration:none;">${phone}</a>
+                  <a href="tel:+${intl}" style="color:#1a1208;text-decoration:none;">${phone}</a>
                 </td>
               </tr>
               <tr>
@@ -75,9 +87,9 @@ export async function POST(req: Request) {
               </tr>
             </table>
             <div style="margin-top:24px;padding:16px;background:#1a1208;border-radius:8px;text-align:center;">
-              <a href="https://wa.me/${phone.replace(/[^0-9]/g, '')}" style="color:#c9a84c;font-weight:600;text-decoration:none;font-size:14px;">Reply on WhatsApp</a>
+              <a href="https://wa.me/${intl}" style="color:#c9a84c;font-weight:600;text-decoration:none;font-size:14px;">Reply on WhatsApp</a>
               <span style="color:#555;margin:0 8px;">|</span>
-              <a href="tel:${phone}" style="color:#c9a84c;font-weight:600;text-decoration:none;font-size:14px;">Call Back</a>
+              <a href="tel:+${intl}" style="color:#c9a84c;font-weight:600;text-decoration:none;font-size:14px;">Call Back</a>
             </div>
             <p style="margin:20px 0 0;font-size:11px;color:#999;text-align:center;">
               This lead was submitted via servedubai.ae (Madinat Alhaya Cleaning Services)
