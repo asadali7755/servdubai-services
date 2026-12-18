@@ -88,7 +88,6 @@ export const WIKI_SERVICE: Record<string, WikiLink> = {
   'apartment-cleaning': { title: "Housekeeping", url: "https://en.wikipedia.org/wiki/Housekeeping" },
   'car-ac-odor-sanitization': { title: "Automobile air conditioning", url: "https://en.wikipedia.org/wiki/Automotive_air_conditioning" },
   'car-interior-detailing': { title: "Auto detailing", url: "https://en.wikipedia.org/wiki/Auto_detailing" },
-  'car-wash-at-home': { title: "Car wash", url: "https://en.wikipedia.org/wiki/Car_wash" },
   'carpet-cleaning': { title: "Carpet cleaning", url: "https://en.wikipedia.org/wiki/Carpet_cleaning" },
   'curtain-cleaning': { title: "Curtain", url: "https://en.wikipedia.org/wiki/Curtain" },
   'dining-chair-cleaning': { title: "Upholstery", url: "https://en.wikipedia.org/wiki/Upholstery" },

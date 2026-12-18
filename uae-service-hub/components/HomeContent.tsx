@@ -105,8 +105,8 @@ export default function HomeContent({ arAreas }: { arAreas?: ArAreaGroup[] }) {
 
       {/* 2b. CAR CARE (English copy, so not on the Arabic home) */}
       {!isAr && <CarShowcase
-        heading="Car Wash at Home in Dubai & across the UAE"
-        intro="We come to your villa driveway, building parking or office with everything needed — foam wash, wheels, glass, interior vacuum, plus interior deep cleaning and AC odour removal when the car needs more. Available in all 7 emirates."
+        heading="Car Interior Cleaning at Your Door in Dubai & the UAE"
+        intro="We come to your villa driveway, building parking or office: fabric seats shampooed or leather cleaned, carpets and mats extracted, dashboard and door panels detailed, and AC vents cleaned to remove musty smells. Available in all 7 emirates."
       />}
 
       {/* 3. EMIRATES */}

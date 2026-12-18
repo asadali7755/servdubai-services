@@ -33,7 +33,6 @@ const SERVICE_ICONS: Record<string, typeof Sparkles> = {
   'mattress-cleaning': BedDouble,
   'curtain-cleaning': Blinds,
   'car-interior-detailing': Car,
-  'car-wash-at-home': Car,
   'car-ac-odor-sanitization': Car,
   'dining-chair-cleaning': UtensilsCrossed,
   'upholstery-cleaning': Sofa,

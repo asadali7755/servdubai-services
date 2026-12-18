@@ -4,7 +4,6 @@ const ALL_SERVICES = [
   'mattress-cleaning',
   'curtain-cleaning',
   'car-interior-detailing',
-  'car-wash-at-home',
   'car-ac-odor-sanitization',
   'dining-chair-cleaning',
   'villa-deep-cleaning',

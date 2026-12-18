@@ -16,7 +16,6 @@ const SERVICES = [
   'Office Cleaning',
   'Kitchen Cleaning',
   'Apartment Cleaning',
-  'Car Wash at Home',
   'Car Interior Cleaning',
   'Car AC & Odor Removal',
 ]

@@ -87,13 +87,6 @@ const OTHER_EMIRATE_COMBOS: ServiceAreaCombo[] = [
 
 // Car services (Oct 2026) — lower-competition sub-areas across all 7 emirates.
 const CAR_COMBOS: ServiceAreaCombo[] = [
-  ...build('car-wash-at-home', ['silicon-oasis', 'international-city', 'mirdif', 'al-barsha']),
-  ...build('car-wash-at-home', ['muwaileh', 'al-nahda'], 'sharjah'),
-  ...build('car-wash-at-home', ['al-rashidiya', 'al-jerf'], 'ajman'),
-  ...build('car-wash-at-home', ['khalifa-city', 'al-ain'], 'abu-dhabi'),
-  ...build('car-wash-at-home', ['rak-city'], 'ras-al-khaimah'),
-  ...build('car-wash-at-home', ['fujairah-city'], 'fujairah'),
-  ...build('car-wash-at-home', ['uaq-city'], 'umm-al-quwain'),
   { emirate: 'dubai', city: 'jlt', service: 'car-interior-detailing' },
   { emirate: 'sharjah', city: 'sharjah-city', service: 'car-interior-detailing' },
   { emirate: 'ajman', city: 'ajman-city', service: 'car-interior-detailing' },
@@ -107,7 +100,7 @@ export const SERVICE_AREA_COMBOS: ServiceAreaCombo[] = [
   ...build('marble-polishing', MARBLE_AREAS), // 4
   ...build('floor-cleaning', FLOOR_AREAS), // 5
   ...OTHER_EMIRATE_COMBOS, // 30
-  ...CAR_COMBOS, // 17
+  ...CAR_COMBOS, // 4
 ] // = 76 combo pages
 
 // ---- Removed combos (kept only so their old URLs can 301 to the city page) ----

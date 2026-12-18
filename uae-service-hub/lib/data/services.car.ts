@@ -1,77 +1,14 @@
 import type { Service } from './services'
 
 /**
- * Car services added Oct 2026 (client confirmed: car wash at home and AC & odour
- * sanitisation across all 7 emirates). Car polishing/ceramic is NOT offered — do not add it.
+ * Car services added Oct 2026 (client confirmed: AC & odour
+ * sanitisation across all 7 emirates). Car wash is NOT offered (removed Dec 2026) — do not add it. Car polishing/ceramic is NOT offered — do not add it.
  * Car seat / interior cleaning already exists as 'car-interior-detailing'.
  * No prices are stated here on purpose — quotes are confirmed on WhatsApp.
  */
 const ALL_EMIRATES = ['dubai', 'sharjah', 'abu-dhabi', 'ajman', 'ras-al-khaimah', 'fujairah', 'umm-al-quwain']
 
 export const CAR_SERVICES: Service[] = [
-  {
-    id: 'car-wash-at-home',
-    name: 'Car Wash at Home',
-    heroTitle: 'Car Wash at Home in Dubai & UAE',
-    heroSubtitle:
-      'A full outside-and-inside car wash at your villa, building parking or office — no queue at the petrol station. Book on WhatsApp in any of the 7 emirates.',
-    slug: 'car-wash-at-home',
-    category: 'domestic',
-    shortDescription:
-      'Car wash at your home, building parking or office anywhere in the UAE — exterior wash, interior vacuum, glass and tyres. Book on WhatsApp.',
-    fullDescription: `Car Wash at Your Doorstep
-
-In the UAE a car collects a layer of fine dust within a day or two, and a weekly wash at a petrol station often means a queue in the heat. Our car wash at home service brings the wash to wherever the car is parked — the driveway of a villa, a basement parking bay, or the office car park.
-
-What a Home Car Wash Includes
-
-A standard visit covers the full exterior body, wheels and tyres, door shuts, and all glass inside and out, followed by a vacuum of seats, mats and boot. The team brings its own equipment and cleaning products. If your building has rules about water use in the parking, tell us when you book and we plan the method around them.
-
-One Car or a Whole Family Fleet
-
-Many households book two or three cars in the same visit, and some businesses book their company cars on a weekly or fortnightly schedule. Washing several cars in one stop is the easiest way to keep every vehicle clean without anyone losing an evening.
-
-Add Interior Cleaning When You Need It
-
-A wash keeps the car looking clean week to week. When the seats need more than a vacuum, add our car interior deep cleaning, or AC and odour treatment if the cabin smells. You can mix services in one booking.
-
-Across All 7 Emirates
-
-Madinat Alhaya offers car wash at home in Dubai, Sharjah, Ajman, Abu Dhabi, Ras Al Khaimah, Fujairah and Umm Al Quwain. Send your location and car type on WhatsApp and we confirm the price and the next available slot.`,
-    contentSections: [
-      { headingLevel: 'h2', heading: 'Why book a car wash at home?', text: 'You save the drive and the queue, the car is washed where it already is, and you can book the same slot every week. It also suits people without a car wash close to their building.' },
-      { headingLevel: 'h3', heading: 'Villa driveways', text: 'For villas we wash the car on the driveway or in the garage and can do several family cars in one visit.' },
-      { headingLevel: 'h3', heading: 'Building parking', text: 'For apartment towers we work in your allocated bay. Share the building name and bay number, and any rules from building management.' },
-      { headingLevel: 'h3', heading: 'Office and company cars', text: 'Company cars can be washed in the office car park during working hours on a regular schedule.' },
-    ],
-    benefits: [
-      'Exterior body wash, wheels and tyres',
-      'Inside and outside glass',
-      'Seats, mats and boot vacuumed',
-      'At your villa, building parking or office',
-      'Several cars in one visit',
-      'Weekly or fortnightly plans available',
-      'Price confirmed on WhatsApp before the visit',
-      'All 7 emirates covered',
-    ],
-    process: [
-      'Send your location, car type and parking details on WhatsApp',
-      'We confirm the price and time slot',
-      'Exterior wash, wheels and tyres',
-      'Glass cleaned inside and out',
-      'Interior vacuum of seats, mats and boot',
-      'Quick walk-round check with you',
-    ],
-    faqs: [
-      { question: 'Can you wash my car in a building basement parking?', answer: 'Yes, in most buildings. Tell us the building name and bay number when you book, and any rules your building has, so we can plan the right method.' },
-      { question: 'Do I need to provide water or electricity?', answer: 'Usually not. The team brings its own equipment. If something is needed from your side we tell you before the visit.' },
-      { question: 'Can you wash more than one car in the same visit?', answer: 'Yes. Many families and offices book several cars together. Send the number and type of cars for one combined quote.' },
-      { question: 'Do you offer a weekly car wash plan?', answer: 'Yes. You can book the same day and time every week or every two weeks.' },
-      { question: 'Do I need to be there during the wash?', answer: 'Not always. If the car is accessible and you leave the key with security or a family member, we can wash it and send photos when done.' },
-    ],
-    images: ['/images/car-services/snow-foam-car-wash-at-home-dubai.webp', '/images/car-services/car-wheel-rim-cleaning-car-wash-at-home.webp'],
-    availableInEmirates: ALL_EMIRATES,
-  },
   {
     id: 'car-ac-odor-sanitization',
     name: 'Car AC & Odor Sanitization',

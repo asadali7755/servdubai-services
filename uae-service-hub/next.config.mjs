@@ -122,7 +122,23 @@ const nextConfig = {
       { source: '/blog/villa-deep-cleaning-dubai-city', destination: '/services/villa-deep-cleaning', permanent: true },
       { source: '/blog/villa-deep-cleaning-dubai-guide', destination: '/services/villa-deep-cleaning', permanent: true },
       // Car polishing/ceramic page was live briefly (Oct 2026) but the service is not offered.
-      { source: '/services/car-polishing-ceramic-coating', destination: '/services/car-wash-at-home', permanent: true },
+      { source: '/services/car-polishing-ceramic-coating', destination: '/services/car-interior-detailing', permanent: true },
+      // Car wash is not offered (removed Dec 2026): service page -> car interior, area pages -> the area.
+      { source: '/services/car-wash-at-home', destination: '/services/car-interior-detailing', permanent: true },
+      { source: '/ar/services/car-wash-at-home', destination: '/ar/services/car-interior-detailing', permanent: true },
+      { source: '/dubai/silicon-oasis/car-wash-at-home', destination: '/dubai/silicon-oasis', permanent: true },
+      { source: '/dubai/international-city/car-wash-at-home', destination: '/dubai/international-city', permanent: true },
+      { source: '/dubai/mirdif/car-wash-at-home', destination: '/dubai/mirdif', permanent: true },
+      { source: '/dubai/al-barsha/car-wash-at-home', destination: '/dubai/al-barsha', permanent: true },
+      { source: '/sharjah/muwaileh/car-wash-at-home', destination: '/sharjah/muwaileh', permanent: true },
+      { source: '/sharjah/al-nahda/car-wash-at-home', destination: '/sharjah/al-nahda', permanent: true },
+      { source: '/ajman/al-rashidiya/car-wash-at-home', destination: '/ajman/al-rashidiya', permanent: true },
+      { source: '/ajman/al-jerf/car-wash-at-home', destination: '/ajman/al-jerf', permanent: true },
+      { source: '/abu-dhabi/khalifa-city/car-wash-at-home', destination: '/abu-dhabi/khalifa-city', permanent: true },
+      { source: '/abu-dhabi/al-ain/car-wash-at-home', destination: '/abu-dhabi/al-ain', permanent: true },
+      { source: '/ras-al-khaimah/rak-city/car-wash-at-home', destination: '/ras-al-khaimah/rak-city', permanent: true },
+      { source: '/fujairah/fujairah-city/car-wash-at-home', destination: '/fujairah/fujairah-city', permanent: true },
+      { source: '/umm-al-quwain/uaq-city/car-wash-at-home', destination: '/umm-al-quwain/uaq-city', permanent: true },
       // .com domain -> canonical .ae (keeps SEO equity on one domain)
       {
         source: '/:path*',

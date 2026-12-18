@@ -9,20 +9,19 @@ import { getWhatsAppLink } from '@/lib/utils/whatsapp'
 import s from './car-showcase.module.css'
 
 const SERVICES = [
-  { slug: 'car-wash-at-home', name: 'Car Wash at Home', text: 'Foam wash, wheels, glass and interior vacuum — at your villa, building parking or office.', icon: '💧' },
   { slug: 'car-interior-detailing', name: 'Car Interior Cleaning', text: 'Seats shampooed or leather conditioned, carpets extracted, dashboard detailed.', icon: '🧽' },
   { slug: 'car-ac-odor-sanitization', name: 'Car AC & Odour Removal', text: 'AC vents cleaned and the cabin sanitised to remove musty, smoke and pet smells.', icon: '🌬️' },
 ]
 
-/** phone screen rotation — foam, wheel, interior, AC */
+/** phone screen rotation — seats, carpets, interior, AC */
 const SCREEN = [
-  'snow-foam-car-wash-at-home-dubai.webp',
-  'car-wheel-rim-cleaning-car-wash-at-home.webp',
+  'car-interior-seat-extraction.webp',
+  'car-interior-carpet-extraction.webp',
   'car-interior-vacuum-cleaning-dubai.webp',
   'car-ac-vent-cleaning-odor-removal.webp',
 ].map(showcaseImg)
-const FLOAT_A = showcaseImg('car-pressure-wash-wheel-arch-mud-removal.webp')
-const FLOAT_B = showcaseImg('foam-car-wash-exterior-detailing-uae.webp')
+const FLOAT_A = showcaseImg('car-interior-steering-wipe.webp')
+const FLOAT_B = showcaseImg('car-interior-door-detail.webp')
 
 export interface CarShowcaseProps {
   id?: string
@@ -54,7 +53,7 @@ export default function CarShowcase({ id = 'car-care', eyebrow = 'Car care at yo
     const t = setInterval(() => setI((n) => (n + 1) % SCREEN.length), 3200)
     return () => clearInterval(t)
   }, [])
-  const wa = getWhatsAppLink('Car Wash at Home')
+  const wa = getWhatsAppLink('Car Interior Cleaning')
   const cards = SERVICES.filter((x) => x.slug !== currentService)
 
   return (
@@ -83,8 +82,8 @@ export default function CarShowcase({ id = 'car-care', eyebrow = 'Car care at yo
 
           <div className={s.btns}>
             <a href={wa} target="_blank" rel="noopener noreferrer" className={s.btnWa} data-lead="whatsapp">Book on WhatsApp</a>
-            {currentService !== 'car-wash-at-home' && (
-              <Link href="/services/car-wash-at-home" className={s.btnGhost}>See car wash at home</Link>
+            {currentService !== 'car-interior-detailing' && (
+              <Link href="/services/car-interior-detailing" className={s.btnGhost}>See car interior cleaning</Link>
             )}
           </div>
         </div>
@@ -106,11 +105,11 @@ export default function CarShowcase({ id = 'car-care', eyebrow = 'Car care at yo
                 </div>
               ))}
               <div className={s.appbar} aria-hidden="true">
-                <b>Car wash</b><span>At home · UAE</span>
+                <b>Car care</b><span>At your door · UAE</span>
               </div>
               <div className={s.sheet}>
                 <span className={s.sheetCap}>{SCREEN[i].caption}</span>
-                <strong className={s.sheetTitle}>Book car wash<br />at home</strong>
+                <strong className={s.sheetTitle}>Book car interior<br />cleaning</strong>
                 <a href={wa} target="_blank" rel="noopener noreferrer" className={s.sheetBtn} data-lead="whatsapp">WhatsApp us</a>
                 <span className={s.dots} aria-hidden="true">
                   {SCREEN.map((_, k) => <i key={k} className={k === i ? s.dotOn : ''} />)}
@@ -119,7 +118,7 @@ export default function CarShowcase({ id = 'car-care', eyebrow = 'Car care at yo
             </div>
           </div>
 
-          <span className={`${s.chip} ${s.chip1}`} aria-hidden="true">Foam wash</span>
+          <span className={`${s.chip} ${s.chip1}`} aria-hidden="true">Seat shampoo</span>
           <span className={`${s.chip} ${s.chip2}`} aria-hidden="true">Interior vacuum</span>
           <span className={`${s.chip} ${s.chip3}`} aria-hidden="true">AC vents</span>
         </Pointer3D>

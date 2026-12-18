@@ -1,5 +1,5 @@
 /**
- * Car-care showcase images supplied by the client (Oct 2026), converted to WebP
+ * Car-care showcase images (car wash photos removed Dec 2026 — car wash is not offered), converted to WebP
  * with keyword file names. They illustrate the service — alt text describes what
  * is in the photo and never claims it is a specific job of ours.
  * (Three supplied images were left out: one carried a Dreamstime watermark, one
@@ -13,40 +13,12 @@ export interface ShowcaseImage {
   width: number
   height: number
   /** car service slug this photo illustrates best */
-  service: 'car-wash-at-home' | 'car-interior-detailing' | 'car-ac-odor-sanitization'
+  service: 'car-interior-detailing' | 'car-ac-odor-sanitization'
 }
 
 const P = '/images/car-services/'
 
 export const CAR_SHOWCASE: ShowcaseImage[] = [
-  {
-    src: `${P}snow-foam-car-wash-at-home-dubai.webp`,
-    alt: 'Snow foam sprayed over a white car during a car wash at home in Dubai',
-    title: 'Snow foam car wash at home — Dubai',
-    caption: 'Snow foam pre-wash lifts dust before the car is touched',
-    width: 1600, height: 1067, service: 'car-wash-at-home',
-  },
-  {
-    src: `${P}car-wheel-rim-cleaning-car-wash-at-home.webp`,
-    alt: 'Alloy wheel rim cleaned by hand with a microfibre cloth as part of a doorstep car wash',
-    title: 'Wheel and rim cleaning — car wash at home',
-    caption: 'Wheels and rims cleaned by hand',
-    width: 1600, height: 1067, service: 'car-wash-at-home',
-  },
-  {
-    src: `${P}foam-car-wash-exterior-detailing-uae.webp`,
-    alt: 'Dark sports car covered in foam for an exterior car wash in the UAE',
-    title: 'Foam exterior car wash — UAE',
-    caption: 'Full exterior foam wash and rinse',
-    width: 1600, height: 1067, service: 'car-wash-at-home',
-  },
-  {
-    src: `${P}car-pressure-wash-wheel-arch-mud-removal.webp`,
-    alt: 'Pressure washer removing mud and sand from a car wheel arch',
-    title: 'Pressure wash for wheel arches and sand',
-    caption: 'Sand and mud rinsed out of the wheel arches',
-    width: 1600, height: 1067, service: 'car-wash-at-home',
-  },
   {
     src: `${P}car-interior-vacuum-cleaning-dubai.webp`,
     alt: 'Technician vacuuming leather car seats during car interior cleaning in Dubai',
@@ -60,6 +32,34 @@ export const CAR_SHOWCASE: ShowcaseImage[] = [
     title: 'Car AC vent cleaning and odour removal',
     caption: 'AC vents brushed clean of dust',
     width: 1600, height: 1067, service: 'car-ac-odor-sanitization',
+  },
+  {
+    src: '/images/car/car-interior-seat-extraction.webp',
+    alt: 'Fabric car seat cleaned with an extraction tool',
+    title: 'Fabric car seat extraction cleaning',
+    caption: 'Fabric seats shampooed and extracted',
+    width: 1280, height: 848, service: 'car-interior-detailing',
+  },
+  {
+    src: '/images/car/car-interior-carpet-extraction.webp',
+    alt: 'Car carpet cleaned with an extraction nozzle',
+    title: 'Car carpet and mat extraction',
+    caption: 'Carpets and mats extracted',
+    width: 1280, height: 848, service: 'car-interior-detailing',
+  },
+  {
+    src: '/images/car/car-interior-steering-wipe.webp',
+    alt: 'Steering wheel and dashboard being wiped clean',
+    title: 'Steering wheel and dashboard cleaning',
+    caption: 'Steering wheel and dashboard wiped',
+    width: 1280, height: 854, service: 'car-ac-odor-sanitization',
+  },
+  {
+    src: '/images/car/car-interior-door-detail.webp',
+    alt: 'Car door panel being detailed by hand',
+    title: 'Car door panel detailing',
+    caption: 'Door panels and handles detailed',
+    width: 720, height: 1280, service: 'car-interior-detailing',
   },
 ]
 

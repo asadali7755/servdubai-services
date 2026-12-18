@@ -28,17 +28,11 @@ export interface CarMedia {
   ownPhoto?: { src: string; alt: string }
 }
 
-import { CAR_SHOWCASE } from './carShowcase'
 
 const P = (id: number, slug: string) => `https://www.pexels.com/photo/${slug}-${id}/`
 const V = (id: number, slug: string) => `https://www.pexels.com/video/${slug}-${id}/`
 
 export const CAR_MEDIA: Record<string, CarMedia> = {
-  'car-wash-at-home': {
-    // client-supplied showcase photos (see carShowcase.ts)
-    photos: CAR_SHOWCASE.filter((i) => i.service === 'car-wash-at-home').map(({ src, alt }) => ({ src, alt })),
-    video: { src: '/videos/car/car-wash-sponge.mp4', poster: '/videos/car/car-wash-sponge-poster.webp', title: 'Hand wash with a soft sponge', source: V(6872477, 'person-washing-black-car'), portrait: true },
-  },
   'car-ac-odor-sanitization': {
     photos: [
       { src: '/images/car-services/car-ac-vent-cleaning-odor-removal.webp', alt: 'Detailing brush cleaning dust from car AC vents for odour removal' },

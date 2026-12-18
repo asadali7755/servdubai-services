@@ -109,7 +109,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return buildMetadata({
     title: (() => {
       const hasCar = combosForCity(emirateSlug, citySlug).some((x) => x.startsWith('car-'))
-      const base = `${hasCar ? 'Cleaning & Car Wash' : 'Cleaning Services'} in ${city.name}`
+      const base = `${hasCar ? 'Cleaning & Car Care' : 'Cleaning Services'} in ${city.name}`
       const withEmirate = `${base}, ${emirate.name}`
       const suffix = ' | Madinat Alhaya'
       if (`${withEmirate} | Free Quote${suffix}`.length <= 64) return `${withEmirate} | Free Quote${suffix}`
@@ -151,7 +151,7 @@ export default async function CityPage({ params }: Props) {
       image: getServiceHoverImage(s.slug, city.slug) ?? s.images[0],
     }
   })
-  // car combos in this area get a featured card too (the area title mentions car wash)
+  // car combos in this area get a featured card too (the area title mentions car care)
   for (const carSlug of combosForCity(emirateSlug, citySlug).filter((x) => x.startsWith('car-') && !pickSlugs.includes(x))) {
     const s = getServiceBySlug(carSlug)
     const extra = getComboExtra(emirateSlug, citySlug, carSlug)

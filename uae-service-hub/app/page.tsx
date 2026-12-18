@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   ...buildMetadata({
     title: 'Cleaning Services in Dubai & UAE',
     description:
-      'Cleaning services in Dubai and all 7 UAE emirates at your door: sofa, carpet, villa and marble cleaning, plus car wash at home. Free WhatsApp quote.',
+      'Cleaning services in Dubai and all 7 UAE emirates at your door: sofa, carpet, villa and marble cleaning, plus car interior cleaning. Free WhatsApp quote.',
     path: '/',
   }),
   keywords: [
